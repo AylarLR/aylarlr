@@ -5,6 +5,7 @@ Lead Developer [ERC SW:TOR](https://discord.gg/ercsw) · Garry's Mod, Lua & shad
 **Code**<br>
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 ![HLSL](https://img.shields.io/badge/HLSL%20%2F%20Shaders-5C2D91?style=for-the-badge&logo=directx&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-1F3A1F?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
 
 **Engines**<br>
 ![Garry's Mod](https://img.shields.io/badge/Garry's%20Mod-1194F0?style=for-the-badge&logo=steam&logoColor=white)
@@ -15,10 +16,8 @@ Lead Developer [ERC SW:TOR](https://discord.gg/ercsw) · Garry's Mod, Lua & shad
 ![Hammer](https://img.shields.io/badge/Hammer%20(Source)-3A3A3A?style=for-the-badge&logo=valve&logoColor=white)
 
 **Data**<br>
-![Node.js](https://img.shields.io/badge/Node.js-1F3A1F?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 
 **Workflow**<br>
 ![Git](https://img.shields.io/badge/Git-181717?style=for-the-badge&logo=git&logoColor=F05032)
@@ -29,6 +28,7 @@ Lead Developer [ERC SW:TOR](https://discord.gg/ercsw) · Garry's Mod, Lua & shad
 **Hosting**<br>
 ![Linux](https://img.shields.io/badge/Linux-1A1A1A?style=for-the-badge&logo=linux&logoColor=FCC624)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 
 ## 🌌 Projects
 
