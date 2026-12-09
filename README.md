@@ -1,4 +1,4 @@
-**Lead Developer [ERC SW:TOR](https://discord.gg/ercsw) · Garry's Mod · Working on Ashfall Project**<br>
+## Lead Developer [ERC SW:TOR](https://discord.gg/ercsw) · Garry's Mod · Working on Ashfall Project**<br>
 **🎓 Studying for a Systems & Networks Technician**
 ## 🧰 What I work with
 
