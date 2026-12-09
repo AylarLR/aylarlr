@@ -1,4 +1,4 @@
-Lead Developer [ERC SW:TOR](https://discord.gg/ercsw) · Garry's Mod, Lua & shaders · Working on Ashfall Project
+Lead Developer [ERC SW:TOR](https://discord.gg/ercsw) · Garry's Mod · Working on Ashfall Project
 
 ## 🧰 What I work with
 
